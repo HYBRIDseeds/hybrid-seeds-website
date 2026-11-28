@@ -1,0 +1,118 @@
+# card_id|emoji icons (OpenMoji) used when no clear photo exists. Remove a line (and the 'emoji' override) to go back to a photo.
+b1|🙋 🍽️
+b2|🤲 🎁
+b3|🧑‍🔧 🛠️
+b4|🗣️ 💬
+b5|🙌 🏅
+b6|🧑‍🍳 🎂
+b8|🧠 💡
+b9|🫴 🍎
+b11|🏃 ⬅️
+b16|🧑 🔨
+b18|📖 🗣️
+b23|🚪 👋
+b25|🏠 🧑
+b563|🌙 🛏️ ⏰
+b572|📅 👇
+b274|😨
+b275|😤 🏅
+b276|🍀
+b277|🛋️ 😌
+b278|🧐
+b279|😮
+b280|🙏 😊
+b281|😕 ❓
+b283|😊
+b286|🥱
+b287|🥵 ☀️
+b288|🥶 ❄️
+b289|😠
+b290|🍽️ 😮‍💨
+b291|🤤 🍔
+b292|🥵 🥤
+b257|🔥 ✋
+b263|🆘
+b528|🌬️
+b529|🌫️
+b530|🌤️ 🙂
+b531|💧 🌡️
+b538|🥵 🌡️
+b539|☁️
+b540|☀️
+b481|👍 😍
+b482|🍕 🤝
+b483|📦 🔒
+# [UPGRADED TO PHOTO] b334|🪥 🦷
+# [UPGRADED TO PHOTO] b335|🪒
+# [UPGRADED TO PHOTO] b347|🪮 💇
+b385|🪙 🪙 🪙
+# [UPGRADED TO PHOTO] b387|🎨 🖌️
+# [UPGRADED TO PHOTO] b389|🪡 🧵
+b399|🏛️ 📜
+# [UPGRADED TO PHOTO] b401|🧶
+# [UPGRADED TO PHOTO] b428|🏃
+# [UPGRADED TO PHOTO] b429|🧗
+b12|🤔
+b17|🔍 🔑
+b20|🥤 😋
+b22|🚶
+b24|🧑‍🎓 📚
+b27|🤹
+b7|🚶 ➡️
+b273|😃
+b282|🤒
+b293|😢
+b254|🥗 💪
+# [UPGRADED TO PHOTO] b338|🧽 🍽️
+b342|✨ 🧼
+# [UPGRADED TO PHOTO] b430|💃
+# [UPGRADED TO PHOTO] b307|🧑‍💼 💬
+b573|📅 7️⃣
+b574|🗓️
+b575|📆
+b569|⏱️
+b559|🕛 ☀️
+f211|💭 😴
+b285|😡 💔
+# [UPGRADED TO PHOTO] b371|🧴 💄
+# [UPGRADED TO PHOTO] b379|🧽 💄
+# [UPGRADED TO PHOTO] b381|🧴 💨
+f103|🧑
+# [UPGRADED TO PHOTO] f96|🤴 👑
+# [UPGRADED TO PHOTO] b224|💍 🧑‍🔧
+b477|👤
+b478|🔑 🔒
+# [UPGRADED TO PHOTO] b536|⛈️
+b258|😵 🆘
+b260|🤧
+b253|🤢
+b250|😷
+b262|😣
+b256|🤕
+b252|🩸 🩹
+b261|🚨 🏥
+# [UPGRADED TO PHOTO] b392|📖
+b395|👻 🎬
+b396|🐉 🧙
+b390|🎉 👥
+# [UPGRADED TO PHOTO] b452|📘 🏫
+b458|🗓️ 🕒
+# [UPGRADED TO PHOTO] b440|📏
+# [UPGRADED TO PHOTO] b459|📱
+# [UPGRADED TO PHOTO] b348|🧴 🫧
+# [UPGRADED TO PHOTO] b376|🧴
+# [UPGRADED TO PHOTO] b341|🛁
+# [UPGRADED TO PHOTO] b361|💍
+# [UPGRADED TO PHOTO] b415|⛷️
+# [UPGRADED TO PHOTO] b408|🏐
+# [UPGRADED TO PHOTO] b534|🧊 🌨️
+# [UPGRADED TO PHOTO] b308|🧑‍💼 🏫
+# [UPGRADED TO PHOTO] b219|💇
+# [UPGRADED TO PHOTO] b141|🐖 🥩
+# [UPGRADED TO PHOTO] b212|🦁 🦓 🦒
+# [UPGRADED TO PHOTO] b237|🚗 🚌 🚚
+# [UPGRADED TO PHOTO] b317|🩳
+# [UPGRADED TO PHOTO] b322|🩲
+# [UPGRADED TO PHOTO] b326|🧥
+# [UPGRADED TO PHOTO] b426|🧘 🟦
+# [UPGRADED TO PHOTO] b336|💇‍♀️ 🔥

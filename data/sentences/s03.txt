@@ -1,0 +1,420 @@
+f68|El carro rojo es mío.|Tengo los ojos rojos.
+f69|La hierba está verde en primavera.|Me gusta la salsa verde.
+f117|La secretaria escribe una carta.|El secretario está en la oficina.
+f123|Mi autor favorito es de Colombia.|El autor firma su libro.
+f125|La reportera habla en la televisión.|El reportero escribe para el periódico.
+f116|El mesero trae la cuenta.|Mi hijo trabaja de mesero.
+f165|Si Dios quiere, nos vemos mañana.|Mi abuela habla con Dios.
+f133|Gano dinero en mi trabajo.|Guardo el dinero en el banco.
+f135|Pago la cuenta de la luz.|La cuenta es de cien dólares.
+f131|La muerte de mi perro fue muy triste.|No le tengo miedo a la muerte.
+f138|Mi equipo favorito es el Real Madrid.|Somos un buen equipo.
+f147|Mi abuelo peleó en la guerra.|La guerra terminó.
+f159|El juego empieza a las siete.|Este juego es para niños.
+f148|Vivimos en paz.|Déjame en paz.
+f129|Los ángeles viven en el cielo.|Mi perro está en el cielo.
+f141|Los adultos hablan de sexo.|El sexo es parte de la vida.
+f142|¿Cuál es el sexo del bebé?|El formulario pide sexo y edad.
+f143|El asesinato fue en la noche.|Vimos una película sobre un asesinato.
+f139|Mi relación con mi hermano es buena.|Ellos tienen una relación.
+f156|Mi hijo ganó la carrera.|La carrera es de diez kilómetros.
+f137|Vamos a la boda de mi prima.|La boda fue muy bonita.
+f144|El ladrón está en la cárcel.|Salió de la cárcel ayer.
+f149|El perro tuvo un ataque.|Mi abuelo tuvo un ataque al corazón.
+f136|Su matrimonio tiene treinta años.|El matrimonio vive en una casa grande.
+f130|Este calor es un infierno.|No creo en el infierno.
+f163|No hay señal aquí.|La señal dice "Alto".
+f146|El sol nos da energía.|No tengo energía hoy.
+f160|El precio de la gasolina subió.|Me gusta el precio.
+f154|La pistola está en la caja.|El policía guarda la pistola.
+f150|Ganó la elección.|Voto en la elección.
+f161|El contrato es por un año.|Lee el contrato antes de firmar.
+f132|La medicina es amarga.|Compro medicina en la farmacia.
+f152|Leo el periódico en la mañana.|El periódico es de hoy.
+f164|Mi hija estudia ciencia.|La ciencia explica el mundo.
+f145|La tecnología cambia muy rápido.|Trabajo en tecnología.
+f162|La policía encontró drogas.|No uses drogas.
+f158|Patea la pelota.|La pelota es roja.
+f153|El veneno es para las ratas.|Cuidado, es veneno.
+f140|Hay gente de todas las razas.|¿De qué raza es tu perro?
+f157|El ejercicio es bueno para el corazón.|Hago ejercicio en la mañana.
+f128|Respeto tu religión.|La religión es importante para mi abuela.
+f134|Tengo veinte dólares.|El dólar está alto.
+f155|Juego un deporte cada semana.|El deporte es bueno para la salud.
+f296|El mundo es grande.|Hay muchos idiomas en el mundo.
+f297|La Tierra gira alrededor del sol.|Vivimos en la Tierra.
+f302|Planto las semillas en la tierra.|Los zapatos tienen tierra.
+f314|Hacemos un fuego para cocinar.|No juegues con fuego.
+f299|El cielo está azul.|Hay nubes en el cielo.
+f310|Necesito aire fresco.|La llanta necesita aire.
+f294|Hace sol hoy.|No mires el sol.
+f287|Nadamos en el mar.|Me gusta el sonido del mar.
+f295|La luna sale en la noche.|Hay luna llena hoy.
+f307|Hay muchas estrellas en el cielo.|Mi hijo es una estrella del fútbol.
+f316|Vivimos en una isla.|La isla tiene playas bonitas.
+f318|No me gusta el calor.|El calor del sol es fuerte.
+f298|El bosque está lleno de árboles.|Hay osos en el bosque.
+f293|El pájaro está en el árbol.|Plantamos un árbol.
+f319|La naturaleza es hermosa.|Caminamos en la naturaleza.
+f301|El viento es fuerte.|El viento mueve los árboles.
+f290|Hay nieve en la montaña.|Las montañas de Utah son bonitas.
+f300|Riego las plantas.|Tengo una planta en la cocina.
+f311|Los niños juegan en la arena.|Tengo arena en los zapatos.
+f288|El océano es muy profundo.|Las ballenas viven en el océano.
+f303|La flor huele rico.|Compro flores para mi mamá.
+f304|El valle es verde.|Vivimos en el valle.
+f317|Subimos la colina.|Los niños corren por la colina.
+f309|Las hojas son verdes.|Escribe en una hoja de papel.
+f313|Las olas son grandes hoy.|El niño juega con las olas.
+f305|Las raíces están en la tierra.|La planta tiene raíces largas.
+f308|El pasto está mojado.|No pises el pasto.
+b528|El viento mueve los árboles.|Ayer hizo mucho viento.
+b529|Hay mucha niebla en la carretera.|No veo nada, hay niebla.
+b530|Me gusta el clima cálido.|Es una noche cálida.
+b531|La toalla está húmeda.|Florida es muy húmeda.
+b532|La lluvia moja la calle.|Hay mucha lluvia en abril.
+b533|Los niños juegan en la nieve.|La nieve es blanca.
+b534|El granizo rompió la ventana.|Hoy cayó granizo.
+b535|Vi un relámpago en el cielo.|Los relámpagos me dan miedo.
+b536|El perro tiene miedo del trueno.|Escuché un trueno.
+b537|El lago tiene hielo.|Cuidado, hay hielo en la calle.
+b538|El autobús está sofocante.|El verano en Arizona es sofocante.
+b539|Mañana va a estar nublado.|Es un día nublado.
+b540|El clima está soleado.|Mañana va a estar soleado.
+b541|El arcoíris tiene siete colores.|Mira, un arcoíris.
+b542|Me gusta la primavera.|Los pájaros cantan en primavera.
+b543|Me encanta el verano.|El verano es muy caliente aquí.
+b544|El otoño es mi estación favorita.|Los árboles cambian de color en otoño.
+b545|El invierno es largo.|Esquiamos en invierno.
+f384|Hay cuatro estaciones.|La primavera es una estación bonita.
+b546|En enero hace mucho frío.|Enero es el primer mes del año.
+b547|Febrero tiene veintiocho días.|Mi hija nació en febrero.
+b548|Marzo es un mes con viento.|Nos vemos en marzo.
+b549|Mi cumpleaños es en abril.|Abril tiene treinta días.
+b550|Las flores salen en mayo.|Me caso en mayo.
+b551|Las vacaciones empiezan en junio.|Junio tiene treinta días.
+b552|El cuatro de julio es un día de fiesta.|Vamos a la playa en julio.
+b553|Mi hijo nació en agosto.|Agosto es muy caliente.
+b554|Septiembre es el noveno mes.|Mi boda es en septiembre.
+b555|Octubre es mi mes favorito.|Las hojas caen en octubre.
+b556|Noviembre tiene treinta días.|Mi cumpleaños es en noviembre.
+b557|Diciembre es muy frío.|Viajamos a México en diciembre.
+b30|Mi perro se llama Max.|El perro ladra mucho.
+b31|El gato toma leche.|Tengo dos gatos.
+b32|Hay muchos peces en el lago.|El pez es de color naranja.
+b33|La vaca come pasto.|Hay muchas vacas en el campo.
+b34|Uso lombrices para pescar.|Hay una lombriz en el jardín.
+b35|El pollo está en la granja.|Comemos pollo con arroz.
+b36|Los patos vuelan al sur.|El pato es amarillo.
+b37|El gato persigue al ratón.|Hay un ratón en la cocina.
+b38|Los delfines son muy inteligentes.|Nadamos con delfines.
+b39|Vimos una ballena en el mar.|La ballena es azul.
+b40|La ardilla come nueces.|Hay muchas ardillas en el parque.
+b41|El mapache abrió la basura.|Los mapaches salen de noche.
+b42|Vimos un venado en la carretera.|El venado tiene cuernos.
+b43|Los murciélagos duermen de día.|Hay un murciélago en la cueva.
+b44|Mi tío tiene tres caballos.|Me gusta montar a caballo.
+b45|La tortuga vive muchos años.|La tortuga nada en el mar.
+b46|Las ovejas comen pasto.|Cuento ovejas para dormir.
+b47|Hay una lagartija en la pared.|La lagartija es verde.
+b48|La serpiente es larga.|Tengo miedo de las serpientes.
+b49|El pájaro hace un nido.|Los pájaros vuelan al sur.
+b50|El tigre es naranja y negro.|El tigre corre muy rápido.
+b51|El león duerme en el sol.|El león es muy fuerte.
+b52|El elefante es muy grande.|Los elefantes viven en África.
+b53|El tiburón tiene muchos dientes.|Vimos un tiburón en el acuario.
+b54|El conejo salta.|Mi hija tiene un conejo blanco.
+b55|El hámster come semillas.|El hámster corre en su rueda.
+b56|El oso come miel.|Vimos un oso en el bosque.
+b57|El mono sube al árbol.|Los monos son muy listos.
+b58|El zorro es rojo.|El zorro come gallinas.
+b59|El cerdo come mucho.|El cerdo es rosado.
+b60|La jirafa come hojas.|La jirafa es muy alta.
+b61|La cabra da leche.|La cabra sube la montaña.
+b62|Los lobos viven en grupos.|El lobo es gris.
+b63|El búho ve muy bien de noche.|El búho está en el árbol.
+b64|El águila es el símbolo de México.|El águila tiene ojos muy buenos.
+b65|El leopardo sube a los árboles.|El leopardo corre rápido.
+b66|El koala come hojas.|El koala duerme mucho.
+b67|El canguro lleva a su bebé.|El canguro vive en Australia.
+b68|La medusa me picó.|Hay medusas en la playa.
+b69|El cangrejo vive en la playa.|Comemos cangrejo.
+b70|El caballito de mar nada despacio.|Vimos un caballito de mar en el acuario.
+f10|El perro es mi animal favorito.|Hay muchos animales en la granja.
+f9|El pájaro tiene dos alas.|El avión tiene alas grandes.
+b104|Como una manzana cada día.|La manzana es verde.
+b105|Las uvas son dulces.|Compro uvas verdes.
+b106|Las fresas son rojas.|Me gusta el helado de fresa.
+b107|El mono come un plátano.|Los plátanos están maduros.
+b108|El durazno es dulce.|Hago un pastel de durazno.
+b109|Me gusta la pera.|La pera está madura.
+b110|La sandía es roja por dentro.|Comemos sandía en verano.
+b111|Tomo jugo de toronja.|La toronja es amarga.
+b112|El melón está maduro.|Corto el melón.
+b113|El aguacate está maduro.|Pon aguacate en el sándwich.
+b114|Pongo moras azules en el cereal.|Las moras azules son buenas para la salud.
+b115|Las cerezas son rojas.|El pastel tiene cerezas.
+b116|El coco es duro.|Tomo agua de coco.
+b117|La naranja tiene vitamina C.|Pelo una naranja.
+b118|La papaya es dulce.|Desayuno papaya con limón.
+b119|La piña es amarilla por dentro.|Me gusta la pizza con piña.
+b120|Las frambuesas son dulces.|Me gusta la mermelada de frambuesa.
+b121|El mango está muy dulce.|Como mango con chile.
+b122|La ciruela es dulce.|Hay ciruelas en el árbol.
+b123|La mandarina es pequeña.|Pelo una mandarina.
+b124|El kiwi es café por fuera.|Corto el kiwi en dos.
+b125|El jugo de maracuyá es muy rico.|El maracuyá tiene muchas semillas.
+b126|El higo es morado.|Mi abuela tiene un árbol de higos.
+b127|El dátil es muy dulce.|Como dátiles en la mañana.
+b128|Hacemos pastel de calabaza.|La calabaza es grande.
+b85|El repollo es verde.|Pongo repollo en los tacos.
+b86|La lechuga está fresca.|Lava la lechuga.
+b87|Corto el tomate.|El tomate está maduro.
+b88|Pongo pepino en la ensalada.|El pepino es verde.
+b89|Corto la cebolla.|La cebolla es blanca.
+b90|Los chícharos están en la sopa.|No me gustan los chícharos.
+b91|El brócoli es verde.|Mi hijo no come brócoli.
+b92|Las zanahorias son anaranjadas.|Corto la zanahoria.
+b93|El rábano es picante.|Pongo rábano en el pozole.
+b94|La espinaca es verde.|Popeye come espinaca.
+b95|Las papas están en la olla.|Me gusta el puré de papa.
+b96|La coliflor es buena para la salud.|Cocino coliflor con queso.
+b97|El apio tiene mucha agua.|Pongo apio en la sopa.
+b98|El pimiento es verde.|Corto el pimiento en tiras.
+b99|La calabacita es verde.|Me gusta la sopa de calabacita.
+b100|Cocino los espárragos.|Los espárragos son verdes.
+b101|El chile es rojo.|No me gusta el chile.
+b102|Pongo ajo en la comida.|El ajo es blanco.
+b103|La alcachofa es verde.|Como alcachofa con limón.
+b459|Mi celular es nuevo.|Te llamo al celular.
+b460|La cafetera está en la cocina.|Prendo la cafetera.
+b461|Mi hijo juega en la tableta.|La tableta tiene una pantalla grande.
+b462|La impresora está en la oficina.|Imprimo los papeles en la impresora.
+b463|La computadora es nueva.|Apaga la computadora.
+b464|Llevo la laptop al trabajo.|Mi laptop es muy rápida.
+b465|Las bocinas son nuevas.|Pon música en las bocinas.
+b466|Mis audífonos son inalámbricos.|Perdí mis audífonos.
+b467|El micrófono no funciona.|Habla en el micrófono.
+b468|Escribo con el teclado.|El teclado tiene muchas teclas.
+b469|Mueve el mouse.|Necesito un mouse nuevo.
+b470|La lámpara está en la mesa.|Apaga la lámpara.
+b471|El refrigerador está lleno.|Abre el refrigerador.
+b472|Calienta la leche en el microondas.|El microondas es pequeño.
+b473|La licuadora hace mucho ruido.|Pongo fruta en la licuadora.
+b474|La tostadora quemó el pan.|Compramos una tostadora.
+b475|Esta aplicación es gratis.|Uso una aplicación para aprender español.
+b476|El internet está lento.|Busco la receta en internet.
+b477|Olvidé mi usuario.|¿Cuál es tu nombre de usuario?
+b478|Cambia tu contraseña.|Olvidé mi contraseña.
+b479|Mira este video.|Grabé un video del bebé.
+b480|Me gusta tu publicación.|Hice una publicación sobre mi viaje.
+b481|Me gusta el chocolate.|Me gusta mucho tu casa.
+b482|Compartimos la pizza.|Comparte el video con tus amigos.
+b483|Guarda el archivo.|Guardo la comida en el refrigerador.
+f250|Me gusta este programa de televisión.|Instalo un programa en la computadora.
+f253|La cámara es nueva.|Toma una foto con la cámara.
+f255|Escucho el radio en el carro.|Prende el radio.
+f248|La red no funciona.|El pescador usa una red.
+f252|La pantalla está rota.|Mira la pantalla.
+f246|Prende el ventilador.|El ventilador está en el techo.
+b332|El jabón huele a flores.|No hay jabón en el baño.
+b333|Me pongo desodorante.|Compré un desodorante nuevo.
+b334|Cepíllate los dientes antes de dormir.|Los niños se cepillan los dientes.
+b335|Me afeito cada mañana.|No me afeité hoy.
+b336|El rizador está caliente.|Mi hija usa el rizador.
+b337|Me seco el pelo con la secadora.|La secadora está en el baño.
+b338|Lava las manos antes de comer.|Lavo el carro.
+b339|Necesito un cepillo de dientes nuevo.|El cepillo de dientes es rojo.
+b340|La pasta de dientes es de menta.|Pon pasta de dientes en el cepillo.
+b341|El bebé toma un baño.|Me doy un baño antes de dormir.
+b342|La ropa está limpia.|Mantén tu cuarto limpio.
+b343|Necesito una toalla.|La toalla es suave.
+b344|Me lavo el pelo con champú.|El champú está en la ducha.
+b345|El acondicionador hace el pelo suave.|Compro champú y acondicionador.
+b346|Me pongo perfume.|Le regalé un perfume a mi esposa.
+b347|Me cepillo el pelo.|La niña se peina.
+b348|El limpiador facial es suave.|Me lavo la cara con limpiador facial.
+b349|Me pongo maquillaje.|El maquillaje está en mi bolsa.
+b431|El lápiz tiene punta.|Escribe con lápiz.
+b432|Firma con pluma.|La pluma no tiene tinta.
+b433|La engrapadora está vacía.|Usa la engrapadora.
+b434|El cuaderno es azul.|Abre tu cuaderno.
+b435|Leo un libro.|El libro está en la mesa.
+b436|Pon una liga elástica en los papeles.|La liga elástica se rompió.
+b437|Escribe con marcador.|El marcador es rojo.
+b438|El sacapuntas es pequeño.|Necesito un sacapuntas.
+b439|Borra con el borrador.|El borrador es rosa.
+b440|Mido la mesa con una regla.|La regla es de plástico.
+b441|Mi estuche es azul.|Guarda los lápices en el estuche.
+b442|El marcador amarillo es para subrayar.|Uso un marcador en el libro.
+b443|Necesito cinta.|Pega la foto con cinta.
+b444|Pinto con lápices de colores.|El lápiz de color es verde.
+b445|Mi hijo dibuja con crayolas.|La crayola es roja.
+b446|La mochila está llena de libros.|Pon la comida en tu mochila.
+b447|La lonchera tiene un sándwich.|Olvidé mi lonchera.
+b448|La carpeta es roja.|Guarda la tarea en la carpeta.
+b449|Necesito clips.|Pon un clip en los papeles.
+b450|El pegamento es blanco.|Pega el papel con pegamento.
+b451|Escribo en mi libreta.|La libreta es pequeña.
+b452|El libro de texto es caro.|Lee el libro de texto.
+b453|La alfombrilla para mouse es negra.|Compré una alfombrilla para mouse.
+b454|Escribe en el pizarrón blanco.|Borro el pizarrón blanco.
+b455|El archivador tiene tres cajones.|Guarda el contrato en el archivador.
+b456|Me siento en la silla de escritorio.|La silla de escritorio tiene ruedas.
+b457|Abre tu casillero.|Mi casillero es el número diez.
+b458|¿Cuál es tu horario?|Mi horario cambia cada semana.
+f353|No, gracias.|No tengo hambre.
+f352|Sí, por favor.|Sí, quiero café.
+f347|Hay un punto en la hoja.|Pon un punto al final.
+f350|Apaga la luz.|La luz es muy fuerte.
+f351|Escucho un sonido.|Me gusta el sonido de la lluvia.
+f358|La imagen es bonita.|Mira la imagen.
+f354|Quiero un pedazo de pastel.|Dame un pedazo de pan.
+f346|Mira el mapa.|El mapa está en el carro.
+f359|La camisa tiene un patrón de rayas.|Me gusta este patrón.
+f357|Hay un hoyo en mi calcetín.|El perro hizo un hoyo.
+f349|La "a" es una vocal.|El español tiene cinco vocales.
+f361|"Comer" es un verbo.|Aprendo un verbo nuevo cada día.
+f362|"Grande" es un adjetivo.|Usa un adjetivo.
+f348|La "b" es una consonante.|Esa palabra tiene muchas consonantes.
+f360|"Perro" es un sustantivo.|El sustantivo es masculino.
+f336|Mide seis pies.|Un pie tiene doce pulgadas.
+f338|Dame la mitad.|La mitad del pastel es para ti.
+f345|La tienda está en la esquina.|Te espero en la esquina.
+f342|¿Cuál es la fecha de hoy?|Escribe la fecha.
+f332|Mide dos metros.|El edificio tiene cien metros.
+f339|Dibuja un círculo.|Nos sentamos en un círculo.
+f341|La temperatura está alta.|¿Cuál es la temperatura hoy?
+f344|El vaso está en el borde de la mesa.|No te sientes en el borde.
+f334|Compro un kilo de tortillas.|Pesa cinco kilos.
+f337|Compro una libra de queso.|El bebé pesa siete libras.
+f340|La caja es un cuadrado.|Dibuja un cuadrado.
+f333|Mide diez centímetros.|Crecí dos centímetros.
+f335|La pantalla tiene cincuenta pulgadas.|Mide tres pulgadas.
+f328|El anillo es de oro.|El oro es caro.
+f324|El niño tira una piedra.|La casa es de piedra.
+f327|Hay polvo en la mesa.|Limpio el polvo.
+f331|¿De qué material es?|El material es suave.
+f323|La mesa es de madera.|La madera es buena para el fuego.
+f330|El collar es de plata.|Tengo un anillo de plata.
+f321|La puerta es de metal.|El metal está frío.
+f322|La botella es de plástico.|No uses bolsas de plástico.
+f320|La ventana es de vidrio.|Cuidado con el vidrio roto.
+f325|El anillo tiene un diamante.|El diamante es muy duro.
+f326|El niño juega con barro.|Las ollas son de barro.
+f329|El cable es de cobre.|El cobre es un metal.
+f170|Vemos una película.|La película es muy buena.
+f167|Me gusta esta canción.|Cantamos una canción.
+f171|Me gusta el arte moderno.|El arte es importante.
+f166|La banda toca en el parque.|Mi hijo toca en una banda.
+f168|¿Tocas un instrumento?|El piano es un instrumento.
+b382|Me gustan las películas de miedo.|Vemos películas en casa.
+b383|Me gusta la música mexicana.|Escucho música en el carro.
+b384|Los juegos de mesa son divertidos.|Jugamos juegos de mesa en la noche.
+b385|Mi hijo colecciona tarjetas.|Coleccionamos piedras.
+b387|Pinto la casa.|Ella pinta flores.
+b389|Coso un botón.|Mi mamá me cosió una camisa.
+b390|El club de lectura es los jueves.|Soy parte de un club.
+b392|Escribo una novela.|La novela tiene trescientas páginas.
+b393|Leo una revista en el avión.|La revista es de cocina.
+b394|Me gustan los cómics de superhéroes.|Compro cómics.
+b395|No veo películas de horror.|El horror me da miedo.
+b396|La fantasía tiene dragones.|Me gusta leer fantasía.
+b397|Vimos una comedia muy chistosa.|La comedia es mi género favorito.
+b398|No me gusta el drama.|La película es un drama.
+b399|Es un edificio histórico.|Leo una novela histórica.
+b400|Veo una serie de televisión con mi esposa.|La serie de televisión tiene tres temporadas.
+b401|Mi mamá teje un suéter.|Aprendo a tejer.
+b402|Me gusta la carpintería.|Mi papá trabaja en carpintería.
+b403|El fútbol es muy popular en México.|Veo el fútbol en la televisión.
+b404|Mi hijo juega fútbol americano.|El fútbol americano es en el estadio.
+b405|Vamos al partido de béisbol.|El béisbol es mi deporte favorito.
+b406|Mi hijo juega básquetbol.|El básquetbol es muy rápido.
+b407|Veo boxeo en la tele.|El boxeo es peligroso.
+b408|Jugamos voleibol en el parque.|El voleibol se juega con una red.
+b409|Juego tenis los sábados.|El tenis es difícil.
+b410|El golf es un deporte tranquilo.|Mi papá juega golf.
+b411|El rugby es popular en Nueva Zelanda.|Mi hijo juega rugby.
+b412|Mi hija hace gimnasia.|La gimnasia es muy difícil.
+b413|Aprendo karate.|El karate viene de Japón.
+b414|Me gusta el ciclismo.|El ciclismo es bueno para el corazón.
+b415|El esquí es caro.|Me gusta el esquí.
+b416|Hago natación en la alberca.|La natación es buena para la espalda.
+b417|El pilates es bueno para la espalda.|Mi esposa hace pilates.
+b418|El entrenador grita.|Mi entrenador es muy bueno.
+b419|La caminadora está en el gimnasio.|Camino en la caminadora.
+b420|La pesa es pesada.|Levanto pesas.
+b421|Los niños saltan la cuerda.|Compro una cuerda de saltar.
+b422|El trampolín está en el patio.|Salto en el trampolín.
+b423|La elíptica es buena para las rodillas.|Uso la elíptica en el gimnasio.
+b424|Levanto peso en el gimnasio.|Quiero bajar de peso.
+b425|Golpeo el saco de boxeo.|El saco de boxeo es pesado.
+b426|Hago yoga en el tapete.|El tapete es verde.
+b427|Hago yoga en la mañana.|El yoga es bueno para el cuerpo.
+b428|Me gusta trotar.|Trotamos en la playa.
+b429|Escalamos la roca.|Me gusta escalar.
+b430|Me gusta bailar.|Bailamos toda la noche.
+b350|La liga del cabello es negra.|Necesito una liga del cabello.
+b351|Los aretes son de oro.|Me pongo aretes.
+b352|Necesito lentes de sol.|Mis lentes de sol están en el carro.
+b353|Uso lentes para leer.|Perdí mis lentes.
+b354|Mi cartera está en el bolsillo.|Perdí mi billetera.
+b355|Mi brazalete es de plata.|Ella lleva un brazalete.
+b356|Mi abuelo usa pañuelo.|El pañuelo es blanco.
+b357|Mi reloj marca la hora.|Me regalaron un reloj.
+b358|Tiene un piercing en la oreja.|El piercing es nuevo.
+b359|Me pongo la diadema.|La diadema es roja.
+b360|La reina tiene una tiara.|La niña lleva una tiara.
+b361|Me pongo el anillo.|Le di un anillo a mi novia.
+b362|El collar es de perlas.|Me pongo el collar.
+b363|La bolsa es de cuero.|Pon las llaves en la bolsa.
+b364|El monedero es rojo.|Mi monedero está vacío.
+b484|Estados Unidos tiene cincuenta estados.|Mi familia vive en Estados Unidos.
+b485|Mis abuelos son de México.|Vamos a México en verano.
+b486|España está en Europa.|Viajamos a España.
+b487|Chile tiene montañas y playas.|Mi amigo es de Chile.
+b488|Argentina tiene buena carne.|Mi vecino es de Argentina.
+b489|Colombia está en Sudamérica.|Mi esposa es de Colombia.
+b490|Francia es famosa por el pan.|París está en Francia.
+b491|El Reino Unido tiene una reina.|Viajé al Reino Unido.
+b492|En Irlanda llueve mucho.|Mi abuelo es de Irlanda.
+b493|Rusia es muy fría.|Moscú está en Rusia.
+b494|China es muy grande.|Mi teléfono viene de China.
+b495|Japón tiene muchos templos.|Tokio está en Japón.
+b496|Corea del Sur está en Asia.|Me gusta la comida de Corea del Sur.
+b497|La India tiene muchas personas.|El té viene de la India.
+b498|Brasil es famoso por el fútbol.|Brasil es el país más grande de Sudamérica.
+b499|Lisboa está en Portugal.|Portugal tiene playas bonitas.
+b500|Copenhague está en Dinamarca.|Dinamarca es un país pequeño.
+b501|Berlín está en Alemania.|Alemania tiene mucha historia.
+b502|Noruega tiene montañas.|Noruega está en el norte de Europa.
+b503|Roma está en Italia.|Italia es famosa por la pasta.
+b71|Las abejas viven en una colmena.|La abeja me picó.
+b72|El escarabajo camina en la hoja.|Hay un escarabajo en el jardín.
+b73|La mariposa vuela entre las flores.|La oruga se convierte en mariposa.
+b74|Hay una palomilla en la lámpara.|Las palomillas salen de noche.
+b75|Hay una araña en el techo.|La araña tiene ocho patas.
+b76|Hay una mosca en mi sopa.|Las moscas vuelan alrededor de la basura.
+b77|La oruga es verde.|La oruga se convierte en mariposa.
+b78|La catarina está en mi mano.|Las catarinas comen insectos pequeños.
+b79|Las hormigas trabajan juntas.|Hay hormigas en la cocina.
+b80|Escucho los grillos en la noche.|El grillo es verde.
+b81|Las cucarachas salen de noche.|Odio las cucarachas.
+b82|Los mosquitos pican en el verano.|Hay muchos mosquitos en el lago.
+b83|El saltamontes es verde.|Mi hijo atrapó un saltamontes.
+b84|La avispa vuela cerca de la casa.|La avispa pica.
+b366|Me pongo base en la cara.|La base es muy clara para mí.
+b367|Ella se pone labial rojo.|Mi labial está en la bolsa.
+b368|El rubor es rosa.|Me pongo un poco de rubor.
+b369|Me pongo sombra de ojos.|La sombra de ojos es café.
+b371|Me pongo primer en la cara.|El primer ayuda al maquillaje.
+b372|Uso la brocha para el rubor.|Lava la brocha.
+b373|Me pongo rímel en las pestañas.|El rímel es resistente al agua.
+b374|El corrector tapa las ojeras.|Compro corrector.
+b375|Me pinto las uñas con esmalte.|El esmalte de uñas está seco.
+b376|La loción huele a coco.|Me pongo loción después del baño.
+b377|Uso delineador de labios.|El delineador de labios es café.
+b378|Las pinzas están en el baño.|Necesito pinzas.
+b379|Uso la esponja para la base.|La esponja está sucia.
+b380|Me pongo brillo en los labios.|El brillo tiene olor a fresa.
+b381|Uso espray fijador para el maquillaje.|El espray fijador dura todo el día.

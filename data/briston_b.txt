@@ -1,0 +1,198 @@
+201|la panadería|f|n|bakery|bakery bread shop|Compro pan en la panadería.
+202|el cine|m|n|movie theater|cinema auditorium|Vamos al cine el sábado.
+203|la cafetería|f|n|coffee shop, cafeteria|coffee shop cafe interior|Desayunamos en la cafetería.
+204|el aeropuerto|m|n|airport|airport terminal|El avión sale del aeropuerto.
+205|la iglesia|f|n|church|church building|La iglesia está en la plaza.
+206|la cancha de fútbol|f|n|soccer field|football pitch|Jugamos en la cancha de fútbol.
+207|la librería|f|n|bookstore|bookshop|Compro libros en la librería.
+208|la gasolinera|f|n|gas station|filling station|Paro en la gasolinera.
+209|la playa|f|n|beach||Nadamos en la playa.
+210|el río|m|n|river||El río es largo.
+211|el banco|m|n|bank|bank building|Guardo mi dinero en el banco.
+212|el zoológico|m|n|zoo|zoo animals visitors|Vemos leones en el zoológico.
+213|el gimnasio|m|n|gym|fitness gym|Hago ejercicio en el gimnasio.
+214|la estación|f|n|train station|train station platform|El tren llega a la estación.
+215|el edificio|m|n|building|office building|El edificio es muy alto.
+216|la torre|f|n|tower|Eiffel tower|La torre es muy alta.
+217|el puente|m|n|bridge|Golden Gate Bridge|Cruzamos el puente.
+218|la oficina de correos|f|n|post office|post office building|Mando una carta desde la oficina de correos.
+219|el salón de belleza|m|n|beauty salon|hair salon|Mi tía va al salón de belleza.
+220|el estadio|m|n|stadium|football stadium|El estadio está lleno.
+221|el campamento|m|n|campsite|camping tents|Dormimos en el campamento.
+222|el lago|m|n|lake|mountain lake|El lago está tranquilo.
+223|el apartamento|m|n|apartment|apartment building|Vivo en un apartamento.
+224|el joyero|m|n|jeweler|jewelry store jeweler|El joyero vende anillos de oro.
+225|la ciudad|f|n|city|city skyline|La ciudad es grande.
+226|la granja|f|n|farm|farm barn|Hay vacas en la granja.
+227|el campo|m|n|countryside, field|green countryside field|El campo es verde.
+228|el coche|m|n|car||Mi coche es rojo.
+229|la motocicleta|f|n|motorcycle||La motocicleta es rápida.
+230|la bicicleta|f|n|bicycle||Voy al parque en bicicleta.
+231|el autobús|m|n|bus|city bus|Tomo el autobús a la escuela.
+232|el tren|m|n|train|passenger train|El tren es largo.
+233|el avión|m|n|airplane|airliner|El avión vuela alto.
+234|el metro|m|n|subway|subway train metro|Tomo el metro en la ciudad.
+235|el patín del diablo|m|n|kick scooter||El niño anda en patín del diablo.
+236|la motoneta|f|n|motor scooter|vespa scooter|La motoneta es pequeña.
+237|el vehículo|m|n|vehicle|vehicles traffic|Este vehículo es nuevo.
+238|el barco|m|n|ship, boat|ship|El barco cruza el mar.
+239|el helicóptero|m|n|helicopter||El helicóptero hace ruido.
+240|el tráiler|m|n|semi truck|semi-trailer truck|El tráiler lleva mucha carga.
+241|la camioneta|f|n|pickup truck||Mi camioneta es grande.
+242|el tractor|m|n|tractor||El tractor trabaja en el campo.
+243|la patineta|f|n|skateboard||Ando en patineta.
+244|la casa rodante|f|n|motorhome, RV|recreational vehicle motorhome|Viajamos en casa rodante.
+245|la camioneta|f|n|van|minivan|La camioneta tiene siete asientos.
+246|la carretera|f|n|highway|highway road|La carretera es larga.
+247|la calle|f|n|street|city street|Vivo en esta calle.
+248|la banqueta|f|n|sidewalk||Camina por la banqueta.
+249|el hospital|m|n|hospital|hospital building|Mi tío está en el hospital.
+250|la tos|f|n|cough|person coughing|Tengo tos.
+251|la fiebre|f|n|fever|thermometer fever|El niño tiene fiebre.
+252|el sangrado|m|n|bleeding|nosebleed|El sangrado ya paró.
+253|el dolor de estómago|m|n|stomachache|person stomach ache|Tengo dolor de estómago.
+254|sano|a|healthy|healthy woman jogging|Como fruta para estar sano.
+255|el dolor de cabeza|m|n|headache|person headache|Tengo dolor de cabeza.
+256|la lesión|f|n|injury|injured knee bandage|Tiene una lesión en la rodilla.
+257|quemarse|v|get burned|burn hand stove|Cuidado, te vas a quemar.
+258|la asfixia|f|n|choking|choking first aid heimlich|La asfixia es una emergencia.
+259|el choque|m|n|car crash|car accident|Hubo un choque en la calle.
+260|la nariz tapada|f|n|stuffy nose|person blowing nose tissue|Tengo la nariz tapada.
+261|la emergencia|f|n|emergency|emergency room sign|¡Es una emergencia!
+262|el dolor|m|n|pain|person in pain|Siento dolor en la espalda.
+263|¡ayuda!|p|help!|person calling for help|¡Ayuda, por favor!
+264|la ambulancia|f|n|ambulance||La ambulancia va al hospital.
+265|la patrulla|f|n|police car||La patrulla tiene luces azules.
+266|el camión de bomberos|m|n|fire truck|fire engine|El camión de bomberos es rojo.
+267|los bomberos|mp|n|firefighters||Los bomberos apagan el fuego.
+268|la policía|f|n|police|police officer|La policía nos ayuda.
+269|el doctor|m|n|doctor|doctor stethoscope|El doctor me revisa.
+270|el enfermero|m|n|nurse|hospital nurse|El enfermero me da la medicina.
+271|el incendio|m|n|fire (blaze)|house fire|El incendio destruyó la casa.
+272|la alarma|f|n|alarm|smoke alarm|La alarma suena muy fuerte.
+273|feliz|a|happy|happy smiling child|Estoy feliz hoy.
+274|asustado|a|scared|scared frightened face|El niño está asustado.
+275|orgulloso|a|proud|proud parents graduation|Mi mamá está orgullosa de mí.
+276|afortunado|a|lucky|four-leaf clover|Soy muy afortunado.
+277|cómodo|a|comfortable|person relaxing comfortable sofa|Este sillón es muy cómodo.
+278|interesado|a|interested|student interested listening|Estoy interesado en el arte.
+279|sorprendido|a|surprised|surprised face|Ella está sorprendida.
+280|agradecido|a|grateful|thank you hands|Estoy agradecido por tu ayuda.
+281|confundido|a|confused|confused man scratching head|Estoy confundido.
+282|enfermo|a|sick|sick person in bed|Hoy estoy enfermo.
+283|contento|a|glad, content|content smiling woman|Estoy contento con mi trabajo.
+284|el amor|m|n|love|couple hugging love|El amor es bonito.
+285|el odio|m|n|hate|angry man shouting|El odio no es bueno.
+286|aburrido|a|bored|bored student|Estoy aburrido.
+287|hace calor|p|it's hot|hot sun thermometer summer|Hoy hace calor.
+288|hace frío|p|it's cold|person cold snow shivering|En enero hace frío.
+289|enojado|a|angry|angry face|Mi papá está enojado.
+290|lleno|a|full (from eating)|full stomach after meal|Ya estoy lleno, gracias.
+291|tengo hambre|p|I'm hungry|hungry child empty plate|Tengo hambre. ¿Comemos?
+292|tengo sed|p|I'm thirsty|thirsty man drinking water|Tengo sed. Quiero agua.
+293|triste|a|sad|sad crying|Estoy triste.
+294|el padre|m|n|father|father with child|Mi padre trabaja mucho.
+295|la madre|f|n|mother|mother with baby|Mi madre cocina muy bien.
+296|la hermana|f|n|sister|two sisters|Mi hermana es mayor.
+297|el hermano|m|n|brother|two brothers|Mi hermano juega fútbol.
+298|el primo|m|n|cousin|cousins children|Mi primo vive en México.
+299|la tía|f|n|aunt|aunt and niece|Mi tía es muy simpática.
+300|el tío|m|n|uncle|uncle and nephew|Mi tío tiene una granja.
+301|la abuela|f|n|grandmother||Mi abuela hace tortillas.
+302|el abuelo|m|n|grandfather||Mi abuelo cuenta historias.
+303|la familia|f|n|family|family portrait|Mi familia es grande.
+304|los padres|mp|n|parents|parents with child|Mis padres viven en Utah.
+305|los hermanos|mp|n|siblings|siblings brothers and sisters|Tengo tres hermanos.
+306|el maestro|m|n|teacher|teacher classroom blackboard|El maestro explica la lección.
+307|el consejero|m|n|counselor|school counselor talking student|El consejero me da un buen consejo.
+308|el director|m|n|principal|school principal office|El director habla con los padres.
+309|el tutor|m|n|tutor|tutor helping student homework|El tutor me ayuda con las matemáticas.
+310|el profesor|m|n|professor|university lecture professor|El profesor enseña historia.
+311|el amigo|m|n|friend|friends laughing together|Él es mi mejor amigo.
+312|el compañero de clase|m|n|classmate|students classmates|Mi compañero de clase es muy amable.
+313|el compañero de equipo|m|n|teammate|teammates high five|Mi compañero de equipo metió un gol.
+314|la camisa|f|n|shirt|dress shirt|La camisa es blanca.
+315|el pantalón|m|n|pants|trousers|El pantalón es negro.
+316|la sudadera|f|n|sweatshirt|hoodie sweatshirt|La sudadera es calientita.
+317|el short|m|n|shorts||Uso short en el verano.
+318|la pijama|f|n|pajamas||Me pongo la pijama para dormir.
+319|los zapatos|mp|n|shoes||Mis zapatos son nuevos.
+320|los calcetines|mp|n|socks||Los calcetines son blancos.
+321|el sombrero|m|n|hat|cowboy hat|El sombrero me protege del sol.
+322|la ropa interior|f|n|underwear||La ropa interior está en el cajón.
+323|los guantes|mp|n|gloves|winter gloves|Uso guantes en el invierno.
+324|las botas|fp|n|boots||Las botas son de cuero.
+325|las chanclas|fp|n|flip-flops||Uso chanclas en la playa.
+326|el abrigo|m|n|coat|winter coat|Ponte el abrigo, hace frío.
+327|el cinturón|m|n|belt|leather belt|El cinturón es café.
+328|la falda|f|n|skirt||La falda es azul.
+329|la corbata|f|n|necktie||Mi papá usa corbata.
+330|la bufanda|f|n|scarf|winter scarf|La bufanda es de lana.
+331|la gorra|f|n|cap|baseball cap|Mi gorra es roja.
+332|el jabón|m|n|soap|bar of soap|Lávate las manos con jabón.
+333|el desodorante|m|n|deodorant||Uso desodorante todos los días.
+334|cepillarse los dientes|v|brush one's teeth|person brushing teeth|Me cepillo los dientes en la noche.
+335|afeitarse|v|shave|man shaving face razor|Mi papá se afeita cada mañana.
+336|el rizador|m|n|curling iron||Uso el rizador para el pelo.
+337|la secadora|f|n|hair dryer||La secadora hace mucho ruido.
+338|lavar|v|wash|washing hands soap water|Lavo los platos después de comer.
+339|el cepillo de dientes|m|n|toothbrush||Mi cepillo de dientes es azul.
+340|la pasta de dientes|f|n|toothpaste||Necesito pasta de dientes.
+341|el baño|m|n|bath|bathtub bath|Me doy un baño caliente.
+342|limpio|a|clean|clean shiny kitchen|La casa está limpia.
+343|la toalla|f|n|towel|bath towels|La toalla está mojada.
+344|el champú|m|n|shampoo|shampoo bottle|Este champú huele rico.
+345|el acondicionador|m|n|conditioner|hair conditioner bottle|Uso acondicionador después del champú.
+346|el perfume|m|n|perfume|perfume bottle|Este perfume huele a flores.
+347|cepillarse / peinarse|v|brush/comb one's hair|woman brushing hair|Me peino antes de salir.
+348|el limpiador facial|m|n|face cleanser|face wash cleanser bottle|Uso limpiador facial en la noche.
+349|el maquillaje|m|n|makeup|makeup cosmetics|Ella usa poco maquillaje.
+350|la liga del cabello|f|n|hair tie|hair elastic scrunchie|Necesito una liga del cabello.
+351|los aretes|mp|n|earrings||Los aretes son de plata.
+352|los lentes de sol|mp|n|sunglasses||Uso lentes de sol en la playa.
+353|los lentes|mp|n|glasses|eyeglasses|Necesito lentes para leer.
+354|la cartera / la billetera|f|n|wallet|leather wallet|Mi dinero está en la cartera.
+355|el brazalete|m|n|bracelet||El brazalete es de oro.
+356|el pañuelo|m|n|handkerchief||Tengo un pañuelo en el bolsillo.
+357|el reloj|m|n|watch (wristwatch)|wristwatch|Mi reloj es nuevo.
+358|el piercing|m|n|piercing|nose piercing|Ella tiene un piercing en la nariz.
+359|la diadema|f|n|headband||La niña usa una diadema rosa.
+360|la tiara|f|n|tiara||La princesa tiene una tiara.
+361|el anillo|m|n|ring (jewelry)|diamond ring|El anillo es de oro.
+362|el collar|m|n|necklace||El collar es muy bonito.
+363|la bolsa|f|n|purse, handbag|handbag|Mi bolsa es negra.
+364|el monedero|m|n|coin purse||Guardo monedas en el monedero.
+366|la base|f|n|foundation (makeup)|liquid foundation makeup bottle|La base es del color de mi piel.
+367|el labial|m|n|lipstick||El labial es rojo.
+368|el rubor|m|n|blush (makeup)|blush makeup compact|Me pongo rubor en las mejillas.
+369|la sombra de ojos|f|n|eyeshadow|eyeshadow palette|La sombra de ojos es azul.
+371|el primer|m|n|makeup primer|makeup primer tube|El primer va antes de la base.
+372|la brocha|f|n|makeup brush||La brocha es suave.
+373|el rímel|m|n|mascara||El rímel es negro.
+374|el corrector|m|n|concealer|makeup concealer|Uso corrector debajo de los ojos.
+375|el esmalte de uñas|m|n|nail polish||El esmalte de uñas es rojo.
+376|la loción|f|n|lotion|body lotion bottle|Uso loción en las manos.
+377|el delineador de labios|m|n|lip liner|lip liner pencil|El delineador de labios es rosa.
+378|las pinzas|fp|n|tweezers||Uso pinzas para las cejas.
+379|la esponja|f|n|makeup sponge|beauty blender sponge|La esponja es rosa.
+380|el brillo|m|n|lip gloss||El brillo hace los labios brillantes.
+381|el espray fijador|m|n|setting spray|makeup setting spray bottle|El espray fijador va al final.
+382|las películas|fp|n|movies|film reel cinema|Me gustan las películas de acción.
+383|la música|f|n|music|musical notes sheet music|Escucho música todo el día.
+384|los juegos de mesa|mp|n|board games||Jugamos juegos de mesa en familia.
+385|coleccionar|v|collect|stamp collection|Me gusta coleccionar monedas.
+386|dibujar|v|draw|sketching drawing pencil|Ella dibuja muy bien.
+387|pintar|v|paint|artist painting canvas|Me gusta pintar paisajes.
+388|leer|v|read|reading a book|Leo antes de dormir.
+389|coser|v|sew|sewing needle thread|Mi abuela sabe coser.
+390|el club|m|n|club|club members meeting|Estoy en el club de ajedrez.
+391|escribir|v|write|writing in notebook|Escribo en mi diario.
+392|la novela|f|n|novel|novel book|Leo una novela de misterio.
+393|la revista|f|n|magazine|magazines|Compro una revista de deportes.
+394|los cómics|mp|n|comics|comic books|Mi hermano lee cómics.
+395|el horror|m|n|horror|horror movie haunted|No me gustan las películas de horror.
+396|la fantasía|f|n|fantasy|dragon fantasy|Me encantan las historias de fantasía.
+397|la comedia|f|n|comedy|comedy theatre masks laughing|La comedia me hace reír.
+398|el drama|m|n|drama|theatre drama stage|Es un drama muy triste.
+399|histórico|a|historical|historical castle|Vemos una película histórica.
+400|la serie de televisión|f|n|TV series|watching tv series|Veo una serie de televisión nueva.

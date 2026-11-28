@@ -1,0 +1,27 @@
+f601|Mi gata es femenina.
+f600|Mi perro es masculino.
+b85|Mi abuela compra un repollo grande.
+f248|La red de la casa es lenta hoy.
+f353|No, no quiero ir.
+f352|¿Tienes hambre? Sí.
+f350|No hay luz en la calle.
+f358|La imagen está en el libro.
+f346|Busco la ciudad en el mapa.
+f361|Este verbo es difícil.
+f336|La mesa mide tres pies.
+f345|Doblamos en la esquina.
+f342|La fecha de la fiesta es el sábado.
+f339|El sol es un círculo amarillo.
+f340|La ventana es un cuadrado.
+f333|El insecto mide un centímetro.
+f328|Mi mamá tiene un reloj de oro.
+f324|Me siento en una piedra.
+f327|El carro tiene mucho polvo.
+f331|Este material es muy fuerte.
+f322|El juguete es de plástico.
+f320|Tomo agua en un vaso de vidrio.
+f325|Ella quiere un diamante.
+f329|La moneda es de cobre.
+f170|Ayer vimos una película de terror.
+b425|Mi hermano tiene un saco de boxeo en casa.
+b350|Uso una liga del cabello para correr.
